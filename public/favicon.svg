@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Green circular background -->
+  <circle cx="256" cy="256" r="256" fill="#8BC34A"/>
+
+  <!-- Clipboard body -->
+  <rect x="156" y="160" width="200" height="240" rx="20" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+
+  <!-- Clipboard top clip -->
+  <rect x="206" y="110" width="100" height="60" rx="15" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+
+  <!-- Checklist lines -->
+  <line x1="196" y1="230" x2="316" y2="230" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <line x1="196" y1="280" x2="316" y2="280" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <line x1="196" y1="330" x2="316" y2="330" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+</svg>
